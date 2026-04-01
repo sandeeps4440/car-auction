@@ -1,0 +1,860 @@
+.admin-page {
+  padding: 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+}
+
+.admin-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  padding: 40px;
+}
+
+.admin-container h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+  font-size: 2.5em;
+}
+
+/* Alerts */
+.alert {
+  padding: 15px 20px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+.alert-error {
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+.alert-success {
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+/* Tabs */
+.admin-tabs-container {
+  margin-bottom: 30px;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.admin-tabs {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  overflow-x: auto;
+}
+
+.tab-btn {
+  padding: 12px 20px;
+  background: none;
+  border: none;
+  border-bottom: 3px solid transparent;
+  color: #666;
+  font-size: 1em;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.tab-btn:hover {
+  color: #333;
+  border-bottom-color: #ddd;
+}
+
+.tab-btn.active {
+  color: #667eea;
+  border-bottom-color: #667eea;
+}
+
+/* Admin Content */
+.admin-content {
+  min-height: 400px;
+}
+
+.admin-section {
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.admin-section h2 {
+  color: #333;
+  margin-bottom: 25px;
+  font-size: 1.8em;
+}
+
+/* Forms */
+.admin-form {
+  max-width: 600px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 8px;
+  font-size: 0.95em;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 1em;
+  font-family: inherit;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.form-hint {
+  display: block;
+  margin-top: 6px;
+  color: #666;
+  font-size: 0.85em;
+}
+
+/* Buttons */
+.btn-primary,
+.btn-success,
+.btn-danger {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1em;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 10px;
+}
+
+.btn-primary {
+  background: #667eea;
+  color: white;
+  width: 100%;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: #5568d3;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+.btn-primary:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.btn-success {
+  background: #28a745;
+  color: white;
+}
+
+.btn-success:hover:not(:disabled) {
+  background: #218838;
+}
+
+.btn-danger {
+  background: #dc3545;
+  color: white;
+}
+
+.btn-danger:hover:not(:disabled) {
+  background: #c82333;
+}
+
+.btn-primary:disabled,
+.btn-success:disabled,
+.btn-danger:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Cars Grid */
+.cars-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.car-card {
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.car-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.car-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.car-details {
+  padding: 20px;
+}
+
+.car-details h3 {
+  color: #333;
+  margin: 0 0 10px 0;
+  font-size: 1.3em;
+}
+
+.car-details p {
+  color: #666;
+  margin: 8px 0;
+  font-size: 0.95em;
+}
+
+.car-description {
+  color: #888;
+  font-style: italic;
+  margin-top: 10px;
+  border-top: 1px solid #eee;
+  padding-top: 10px;
+}
+
+.car-id {
+  color: #999;
+  font-size: 0.85em;
+  margin-top: 10px;
+}
+
+/* Auctions Table */
+.auctions-table {
+  overflow-x: auto;
+  margin-top: 20px;
+}
+
+.auctions-table table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.auctions-table th {
+  background: #667eea;
+  color: white;
+  padding: 15px;
+  text-align: left;
+  font-weight: 600;
+}
+
+.auctions-table td {
+  padding: 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+.auctions-table tbody tr:hover {
+  background: #f9f9f9;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 6px 12px;
+  background: #28a745;
+  color: white;
+  border-radius: 20px;
+  font-size: 0.85em;
+  font-weight: 600;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.action-buttons button {
+  padding: 8px 15px;
+  font-size: 0.9em;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.action-buttons .btn-success {
+  background: #28a745;
+  color: white;
+}
+
+.action-buttons .btn-success:hover {
+  background: #218838;
+}
+
+.action-buttons .btn-danger {
+  background: #dc3545;
+  color: white;
+}
+
+.action-buttons .btn-danger:hover {
+  background: #c82333;
+}
+
+/* Utility Classes */
+.text-center {
+  text-align: center;
+  color: #666;
+  padding: 30px 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .admin-container {
+    padding: 20px;
+  }
+
+  .admin-container h1 {
+    font-size: 1.8em;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .cars-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-tabs {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .tab-btn {
+    border-bottom: none;
+    border-left: 3px solid transparent;
+    padding: 12px 15px;
+  }
+
+  .tab-btn.active {
+    border-left-color: #667eea;
+    border-bottom-color: transparent;
+  }
+
+  .action-buttons {
+    flex-direction: column;
+  }
+
+  .action-buttons button {
+    width: 100%;
+  }
+
+  .auctions-table table {
+    font-size: 0.9em;
+  }
+
+  .auctions-table th,
+  .auctions-table td {
+    padding: 10px;
+  }
+}
+
+/* Auctions with Bids Display */
+.auctions-with-bids {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.auctions-list,
+.bids-history {
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.auctions-list h3,
+.bids-history h3 {
+  color: #333;
+  margin-bottom: 15px;
+  font-size: 1.2em;
+  border-bottom: 2px solid #667eea;
+  padding-bottom: 10px;
+}
+
+.auctions-list table,
+.bids-history table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.auctions-list th,
+.bids-history th {
+  background: #667eea;
+  color: white;
+  padding: 12px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 0.9em;
+}
+
+.auctions-list td,
+.bids-history td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  font-size: 0.9em;
+}
+
+.auctions-list tbody tr {
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.auctions-list tbody tr:hover {
+  background: #e8eef9;
+}
+
+.auctions-list tbody tr.selected {
+  background: #667eea;
+  color: white;
+}
+
+.auctions-list tbody tr.selected td {
+  color: white;
+}
+
+.bids-history tbody tr.winning-bid {
+  background: #d4edda;
+  font-weight: 600;
+}
+
+.bids-history tbody tr.winning-bid td {
+  color: #155724;
+}
+
+/* Completed Auctions */
+.completed-auctions {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.auction-result-card {
+  background: white;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.auction-result-card:hover {
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  transform: translateY(-5px);
+}
+
+.result-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 10px;
+}
+
+.result-header h3 {
+  color: #333;
+  margin: 0;
+  font-size: 1.2em;
+}
+
+.result-header .status-badge {
+  font-size: 0.75em;
+  padding: 8px 15px;
+}
+
+.status-badge.sold {
+  background: #28a745;
+  color: white;
+}
+
+.status-badge.unsold {
+  background: #ffc107;
+  color: #333;
+}
+
+.result-details {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.result-details p {
+  margin: 0;
+  color: #666;
+  font-size: 0.95em;
+}
+
+.result-details p strong {
+  color: #333;
+  font-weight: 600;
+}
+
+.result-details .profit {
+  background: #d4edda;
+  color: #155724;
+  padding: 10px;
+  border-radius: 5px;
+  font-weight: 600;
+  margin-top: 5px;
+}
+
+.result-details .no-winner {
+  background: #f8d7da;
+  color: #721c24;
+  padding: 10px;
+  border-radius: 5px;
+  text-align: center;
+  font-weight: 600;
+}
+
+/* Responsive for Auctions with Bids */
+@media (max-width: 1024px) {
+  .auctions-with-bids {
+    grid-template-columns: 1fr;
+  }
+
+  .completed-auctions {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Auto-Bidders Section */
+.autobidders-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.autobidders-card {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 25px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.autobidders-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  border-color: #667eea;
+}
+
+.autobidders-card h3 {
+  color: #333;
+  margin: 0 0 15px 0;
+  font-size: 1.2em;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.autobidders-card p {
+  color: #666;
+  font-size: 0.95em;
+  margin: 10px 0;
+  line-height: 1.5;
+}
+
+.autobidders-card.full-width {
+  grid-column: 1 / -1;
+}
+
+.autobidders-card.full-width .autobidders-card-content {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.autobidders-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.autobidders-card .form-group {
+  margin-bottom: 0;
+}
+
+.autobidders-card input[type="number"],
+.autobidders-card input[type="text"] {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 0.95em;
+}
+
+.autobidders-card input[type="number"]:focus,
+.autobidders-card input[type="text"]:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.autobidders-card label {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 6px;
+  font-size: 0.9em;
+}
+
+.autobid-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.autobid-buttons button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  font-size: 0.9em;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.autobid-buttons .btn-primary {
+  background: #667eea;
+  color: white;
+  margin-top: 0;
+  width: 100%;
+}
+
+.autobid-buttons .btn-primary:hover:not(:disabled) {
+  background: #5568d3;
+}
+
+.autobid-buttons .btn-success {
+  background: #28a745;
+  color: white;
+  margin-top: 0;
+  width: 100%;
+}
+
+.autobid-buttons .btn-success:hover:not(:disabled) {
+  background: #218838;
+}
+
+.autobid-buttons .btn-danger {
+  background: #dc3545;
+  color: white;
+  margin-top: 0;
+  width: 100%;
+}
+
+.autobid-buttons .btn-danger:hover:not(:disabled) {
+  background: #c82333;
+}
+
+.autobid-buttons button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.status-text {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  font-size: 0.95em;
+  padding: 10px;
+  background: #f0f0f0;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+.status-text.active {
+  color: #28a745;
+  background: #d4edda;
+}
+
+.status-text.inactive {
+  color: #666;
+  background: #e9ecef;
+}
+
+.status-indicator {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  animation: pulse 2s infinite;
+}
+
+.status-indicator.active {
+  background: #28a745;
+}
+
+.status-indicator.inactive {
+  background: #999;
+  animation: none;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.bidders-list-container {
+  margin-top: 15px;
+  max-height: 300px;
+  overflow-y: auto;
+  border: 1px solid #e0e0e0;
+  border-radius: 5px;
+  background: #f9f9f9;
+}
+
+.bidders-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.bidder-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 15px;
+  border-bottom: 1px solid #e0e0e0;
+  font-size: 0.9em;
+}
+
+.bidder-item:last-child {
+  border-bottom: none;
+}
+
+.bidder-item:hover {
+  background: #f0f0f0;
+}
+
+.bidder-name {
+  font-weight: 600;
+  color: #333;
+}
+
+.bidder-email {
+  color: #666;
+  font-size: 0.85em;
+}
+
+.bidder-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+/* Responsive Auto-Bidders */
+@media (max-width: 1200px) {
+  .autobidders-container {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  }
+
+  .autobidders-card.full-width .autobidders-card-content {
+    grid-template-columns: 1fr;
+  }
+
+  .autobid-buttons {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .autobidders-container {
+    grid-template-columns: 1fr;
+  }
+
+  .autobidders-card {
+    padding: 20px;
+  }
+
+  .autobidders-card h3 {
+    font-size: 1.1em;
+  }
+
+  .autobidders-card.full-width .autobidders-card-content {
+    grid-template-columns: 1fr;
+  }
+
+  .autobid-buttons {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .autobid-buttons button {
+    padding: 12px 10px;
+    font-size: 0.85em;
+  }
+
+  .bidders-list-container {
+    max-height: 250px;
+  }
+
+  .bidder-item {
+    padding: 10px 12px;
+    font-size: 0.85em;
+  }
+}
